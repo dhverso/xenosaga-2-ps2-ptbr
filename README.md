@@ -36,15 +36,11 @@ inimigos, missões da Campanha GS e imagens com texto em português.
 
 | Onde você joga | Arquivo | O que vem dentro |
 |---|---|---|
-| PCSX2 ou PlayStation 2 | `XS2_PTBR_(versão).zip` | Patches xdelta dos dois discos, em duas versões (veja abaixo) |
+| PCSX2 ou PlayStation 2 | `XS2_PTBR_(versão).zip` | Patches xdelta dos dois discos |
 | Project Zohar (PC) | `XS2_PTBR_(versão)_ProjectZohar.zip` | Mod `xs2-ptbr.zpk` |
 
-**No PCSX2 e no PlayStation 2 há duas versões do patch.** Use só uma delas:
-
-| Versão | Para quem | Diferença |
-|---|---|---|
-| **Completa** | quem quer tudo em português | O programa do jogo (`SLUS_208.92` e `SLUS_211.33`) muda só nos textos, por isso o RetroAchievements não reconhece o jogo. |
-| **RetroAchievements** | quem quer as conquistas | O programa do jogo fica igual ao original. A pausa, o aviso de pular cena, os títulos dos quadros e os avisos do Memory Card ficam em inglês. O resto fica em português. |
+No PCSX2 e no PlayStation 2, o programa do jogo (`SLUS_208.92` e `SLUS_211.33`) muda nos textos. Por isso, **o RetroAchievements não
+reconhece a ISO traduzida**.
 
 Como instalar: veja **💾 Instalação** abaixo.
 
@@ -102,14 +98,14 @@ Você precisa das suas **próprias ISOs** da versão americana (NTSC-U). **Este 
 
 1. Baixe o `XS2_PTBR_(versão).zip` na página de [Releases](../../releases) e descompacte.
 2. **Faça uma cópia** das suas ISOs originais.
-3. Escolha a versão (**Completa** ou **RetroAchievements**) e aplique o patch de cada disco, sempre da mesma versão:
+3. Aplique o patch de cada disco:
    - **🪟 Windows:** abra o [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher). Em *Original file*,
      escolha a **cópia** da ISO; em *XDelta patch*, o arquivo `.xdelta` do mesmo disco. Depois clique em *Apply patch*.
      O Delta Patcher grava o resultado **por cima** do arquivo escolhido, por isso use a cópia.
-   - **🐧 Linux/macOS** (na outra versão, troque `Completa` por `RetroAchievements`):
+   - **🐧 Linux/macOS:**
      ```
-     xdelta3 -d -s "Xenosaga Episode II - Jenseits von Gut und Boese (USA) (Disc 1).iso" XS2_PTBR_Disco1_Completa.xdelta XS2_PTBR_Disco1.iso
-     xdelta3 -d -s "Xenosaga Episode II - Jenseits von Gut und Boese (USA) (Disc 2).iso" XS2_PTBR_Disco2_Completa.xdelta XS2_PTBR_Disco2.iso
+     xdelta3 -d -s "Xenosaga Episode II - Jenseits von Gut und Boese (USA) (Disc 1).iso" XS2_PTBR_Disco1.xdelta XS2_PTBR_Disco1.iso
+     xdelta3 -d -s "Xenosaga Episode II - Jenseits von Gut und Boese (USA) (Disc 2).iso" XS2_PTBR_Disco2.xdelta XS2_PTBR_Disco2.iso
      ```
 4. (Opcional) Confira a ISO traduzida com os códigos do `LEIA-ME.txt`.
 5. Abra a ISO traduzida no emulador (PCSX2, por exemplo) ou no console. Saves do jogo em inglês funcionam normalmente.
@@ -135,8 +131,8 @@ O Project Zohar é um projeto separado, sem ligação com esta tradução, e tam
 
 1. Baixe o [Project Zohar](https://github.com/OpokXeno/project-zohar/releases) e o `XS2_PTBR_(versão)_ProjectZohar.zip`
    na página de [Releases](../../releases). Descompacte os dois.
-2. Abra o Project Zohar, escolha o **Episode II** e converta as suas ISOs **americanas originais**. Não use a ISO com o
-   patch da tradução.
+2. Abra o Project Zohar, escolha o **Episode II** e converta as suas ISOs **americanas originais**. As ISOs com
+   o patch da tradução também servem.
 3. Abra **Mods** e escolha a aba do **Episode II**.
 4. Escolha **Add a mod** → **Add mod pack (.zpk)...** e selecione o `xs2-ptbr.zpk`. O mod já entra ativado.
 5. Volte e clique em **Play**.
@@ -150,7 +146,7 @@ desative o mod na mesma tela.
 ## 🔒 Segurança
 
 - Baixe os patches e o mod **só pela página de [Releases](../../releases) deste repositório**.
-- Confira os arquivos com o `SHA256SUMS.txt` de cada zip (Windows: `certutil -hashfile XS2_PTBR_Disco1_Completa.xdelta SHA256`;
+- Confira os arquivos com o `SHA256SUMS.txt` de cada zip (Windows: `certutil -hashfile XS2_PTBR_Disco1.xdelta SHA256`;
   Linux/macOS: `sha256sum -c SHA256SUMS.txt`).
 - Faça backup do seu cartão de memória antes de jogar (no PCSX2, o `Mcd001.ps2` da pasta `memcards`).
 
@@ -160,7 +156,6 @@ desative o mod na mesma tela.
 |---|---|
 | O Delta Patcher dá erro de checksum ou "source file" | A ISO não é a americana original 1:1 (ou já foi traduzida antes). Confira o CRC32/SHA-1 da tabela acima. |
 | Textos misturados (parte em inglês, parte em português) depois de atualizar | Você carregou um *save state* feito com a versão anterior. Reinicie o jogo e continue pelo save do cartão de memória. |
-| PCSX2: avisos do Memory Card e pausa em inglês | Você usou o patch **RetroAchievements**. Para ter tudo em português, use o **Completa** na ISO original. |
 | O disco 2 não é aceito na troca de disco | Aplique o patch do disco 2 na ISO do **disco 2**, da mesma versão do patch usada no disco 1. |
 | Project Zohar: o jogo abre em inglês | Confira em **Mods**, na aba do Episode II, se o mod está na lista **Enabled**. |
 | Tela preta ou travamento | Abra uma issue informando onde aconteceu. |
