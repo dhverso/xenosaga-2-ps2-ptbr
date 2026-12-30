@@ -79,7 +79,6 @@ Como instalar: veja **💾 Instalação** abaixo.
 | Créditos finais | Ficam como no original. |
 | Placas dos cenários e telas de computador dentro das cenas | Fazem parte da arte e dos vídeos do jogo. |
 | Logotipos e copyright | Marcas registradas. |
-| Siglas desenhadas dentro de ícones | Ficam como no original. |
 
 Se encontrar outra coisa em inglês, abra uma issue.
 
