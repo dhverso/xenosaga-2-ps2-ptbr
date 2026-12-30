@@ -22,11 +22,11 @@ inimigos, missões da Campanha GS e imagens com texto em português.
 
 | | |
 |---|---|
-| ![Tela de título](imagens/fotos/01.jpg) | ![Resumo da história ao carregar](imagens/fotos/02.jpg) |
+| ![Tela de título](imagens/fotos/01b.jpg) | ![Resumo da história ao carregar](imagens/fotos/02b.jpg) |
 | Tela de título | Resumo da história ao carregar |
-| ![A visita ao Helmer](imagens/fotos/03.jpg) | ![A Shion sem o uniforme](imagens/fotos/04.jpg) |
-| A visita ao Helmer | A Shion sem o uniforme |
-| ![Menu principal](imagens/fotos/05.jpg) | ![Batalha com os E.S.](imagens/fotos/06.jpg) |
+| ![A visita ao Helmer](imagens/fotos/03.jpg) | ![A Shion com outra roupa](imagens/fotos/04b.jpg) |
+| A visita ao Helmer | A Shion com outra roupa |
+| ![Menu principal](imagens/fotos/05b.jpg) | ![Batalha com os E.S.](imagens/fotos/06b.jpg) |
 | Menu principal | Batalha com os E.S. |
 
 ## 📥 Download
@@ -68,7 +68,7 @@ Como instalar: veja **💾 Instalação** abaixo.
 
 - **Interface:** PV/PE no lugar de HP/EP, Impulso (Boost), Golpe especial.
 - **Termos do mundo:** *Federation → Federação · Realian → Realiano · Song of Nephilim → Canção de Nephilim*.
-- **Nomes próprios ficam:** personagens, naves (Elsa, Durandal), termos como Zohar, Gnosis e E.S..
+- **Nomes próprios ficam:** personagens, naves (Elsa, Durandal), termos como E.S., Zohar e Gnosis.
 
 ## 🚫 O que não foi traduzido (de propósito)
 
@@ -101,7 +101,7 @@ Você precisa das suas **próprias ISOs** da versão americana (NTSC-U). **Este 
    - **🪟 Windows:** abra o [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher). Em *Original file*,
      escolha a **cópia** da ISO; em *XDelta patch*, o arquivo `.xdelta` do mesmo disco. Depois clique em *Apply patch*.
      O Delta Patcher grava o resultado **por cima** do arquivo escolhido, por isso use a cópia.
-   - **🐧 Linux/macOS:**
+   - **🐧 Linux/macOS:** ponha as ISOs originais e os arquivos `.xdelta` na mesma pasta, abra o terminal nela e use:
      ```
      xdelta3 -d -s "Xenosaga Episode II - Jenseits von Gut und Boese (USA) (Disc 1).iso" XS2_PTBR_Disco1.xdelta XS2_PTBR_Disco1.iso
      xdelta3 -d -s "Xenosaga Episode II - Jenseits von Gut und Boese (USA) (Disc 2).iso" XS2_PTBR_Disco2.xdelta XS2_PTBR_Disco2.iso
@@ -131,7 +131,7 @@ O Project Zohar é um projeto separado, sem ligação com esta tradução, e tam
 1. Baixe o [Project Zohar](https://github.com/OpokXeno/project-zohar/releases) e o `XS2_PTBR_(versão)_ProjectZohar.zip`
    na página de [Releases](../../releases). Descompacte os dois.
 2. Abra o Project Zohar, escolha o **Episode II** e converta as suas ISOs **americanas originais**. As ISOs com
-   o patch da tradução também servem.
+   o patch da tradução também servem; o Project Zohar pode avisar que não as conhece ("untested"), e é normal.
 3. Abra **Mods** e escolha a aba do **Episode II**.
 4. Escolha **Add a mod** → **Add mod pack (.zpk)...** e selecione o `xs2-ptbr.zpk`. O mod já entra ativado.
 5. Volte e clique em **Play**.
@@ -184,7 +184,7 @@ frase estranha, abra uma [issue](../../issues), porque toda sugestão ajuda.
 - *Xenosaga Episode II: Jenseits von Gut und Böse* e todos os nomes, marcas e personagens pertencem aos seus donos
   (© Bandai Namco Entertainment / Monolith Soft).
 - O patch contém **apenas as diferenças** em relação ao jogo original e **não funciona sem uma cópia do jogo**. O mod do
-  Project Zohar traz só os textos, as tabelas e as imagens que a tradução alterou. O jogo não é distribuído aqui. Não peça nem compartilhe ISOs neste repositório.
+  Project Zohar traz só os arquivos que a tradução alterou, inclusive o vídeo final. O jogo não é distribuído aqui. Não peça nem compartilhe ISOs neste repositório.
 - Pode usar e compartilhar o patch à vontade, **de graça**. Ele **não pode ser vendido** nem monetizado. Se alguém
   cobrou por ele, você foi enganado. Veja [LICENSE.txt](LICENSE.txt).
 - Se você é detentor de algum direito e quer que algo seja retirado, abra uma issue ou entre em contato pelo GitHub.
