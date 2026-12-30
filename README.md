@@ -143,7 +143,7 @@ desative o mod na mesma tela.
 - **Vídeos com imagem melhor (opcional):** em **Settings** → **Graphics** → **Movies**, use *FMV chroma smoothing* = On,
   *FMV deblocking* = Light e *FMV scaling* = Lanczos.
 - **Saves do PCSX2:** em **Settings** → **Saves** → **Import and export saves**, escolha o seu cartão de memória.
-- **O que fica em inglês no Project Zohar:** a palavra OPTIONS da tela de título, que fazem parte do programa dele.
+- **O que fica em inglês no Project Zohar:** a palavra OPTIONS da tela de título, que faz parte do programa dele.
 
 ## 🔒 Segurança
 
