@@ -22,11 +22,9 @@ inimigos, missões da Campanha GS e imagens com texto em português.
 
 | | |
 |---|---|
-| ![Tela de título](imagens/fotos/01b.jpg) | ![Resumo da história ao carregar](imagens/fotos/02b.jpg) |
-| Tela de título | Resumo da história ao carregar |
-| ![A visita ao Helmer](imagens/fotos/03.jpg) | ![A Shion com outra roupa](imagens/fotos/04b.jpg) |
-| A visita ao Helmer | A Shion com outra roupa |
-| ![Menu principal](imagens/fotos/05b.jpg) | ![Batalha com os E.S.](imagens/fotos/06b.jpg) |
+| ![Tela de título](imagens/fotos/titulo.jpg) | ![A Shion com outra roupa](imagens/fotos/legenda.jpg) |
+| Tela de título | A Shion com outra roupa |
+| ![Menu principal](imagens/fotos/menu.jpg) | ![Batalha com os E.S.](imagens/fotos/luta.jpg) |
 | Menu principal | Batalha com os E.S. |
 
 ## 📥 Download
