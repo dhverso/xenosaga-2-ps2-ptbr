@@ -22,8 +22,8 @@ inimigos, missões da Campanha GS e imagens com texto em português.
 
 | | |
 |---|---|
-| ![Tela de título](imagens/fotos/01.jpg) | ![O começo, em Miltia](imagens/fotos/02.jpg) |
-| Tela de título | O começo, em Miltia |
+| ![Tela de título](imagens/fotos/01.jpg) | ![Resumo da história ao carregar](imagens/fotos/02.jpg) |
+| Tela de título | Resumo da história ao carregar |
 | ![Conversa](imagens/fotos/03.jpg) | ![Menu principal](imagens/fotos/04.jpg) |
 | Conversa | Menu principal |
 | ![Batalha](imagens/fotos/05.jpg) | ![Batalha com os E.S.](imagens/fotos/06.jpg) |
