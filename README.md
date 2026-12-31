@@ -22,9 +22,9 @@ inimigos, missões da Campanha GS e imagens com texto em português.
 
 | | |
 |---|---|
-| ![Tela de título](imagens/fotos/titulo.jpg) | ![A Shion com outra roupa](imagens/fotos/legenda.jpg) |
-| Tela de título | A Shion com outra roupa |
-| ![Menu principal](imagens/fotos/menu2.jpg) | ![Batalha com os E.S.](imagens/fotos/luta2.jpg) |
+| ![Tela de título](imagens/fotos/titulo.jpg) | ![O começo, em Miltia](imagens/fotos/legenda2.jpg) |
+| Tela de título | O começo, em Miltia |
+| ![Menu principal](imagens/fotos/menu2.jpg) | ![Batalha com os E.S.](imagens/fotos/luta3.jpg) |
 | Menu principal | Batalha com os E.S. |
 
 ## 📥 Download
